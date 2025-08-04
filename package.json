@@ -4,17 +4,13 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cross-env NODE_OPTIONS='--experimental-vm-modules' jest"
   },
   "author": "",
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@babel/core": "^7.28.0",
-    "@babel/preset-env": "^7.28.0",
-    "@babel/preset-typescript": "^7.27.1",
-    "@types/jest": "^30.0.0",
-    "jest": "^30.0.5",
-    "typescript": "^5.9.2"
+    "cross-env": "^10.0.0",
+    "jest": "^30.0.5"
   }
 }
