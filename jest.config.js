@@ -1,6 +1,7 @@
 const config = {
   verbose: true,
-  setupFilesAfterEnv: ['<rootDir>/src/setupTests.ts'],
+  roots: ["<rootDir>/src/"],
+  setupFilesAfterEnv: ['<rootDir>/src/setupTests.js'],
 };
 
 export default config;
